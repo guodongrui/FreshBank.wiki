@@ -15,3 +15,5 @@
 ## 3. 本地 master 分支下 git merge develop
 
 ## 4. 写 wiki
+
+四天后所有人都提交了总结到 wiki
